@@ -18,19 +18,19 @@ class DatabaseSeeder extends Seeder
 
         // Clear existing users to avoid conflicts
         User::where('email', 'like', '%@speedgo.com')->delete();
-        User::where('phone', 'in', ['81338640', '81338641', '81338642', '81338643'])->delete();
+        User::where('phone', 'in', ['70000001', '70000002', '70000003', '70000004'])->delete();
 
         User::factory()->create([
             'name' => 'Test Customer',
             'email' => 'customer@speedgo.com',
-            'phone' => '81338640', // Your real Lebanese phone number
+            'phone' => '70000001', // Fake number for testing
             'password' => Hash::make('password'),
             'role' => 'customer',
         ]);
         User::create([
             'name' => 'Test Driver',
             'email' => 'driver@speedgo.com',
-            'phone' => '81338641', // Similar number for driver testing
+            'phone' => '70000002', // Fake number for testing
             'password' => Hash::make('password'),
             'role' => 'driver',
             'latitude' => 0.0,
@@ -39,7 +39,7 @@ class DatabaseSeeder extends Seeder
         User::create([
             'name' => 'Driver Two',
             'email' => 'driver2@speedgo.com',
-            'phone' => '81338642',
+            'phone' => '70000003',
             'password' => Hash::make('password'),
             'role' => 'driver',
             'latitude' => 0.0,
@@ -48,7 +48,7 @@ class DatabaseSeeder extends Seeder
         User::create([
             'name' => 'Driver Three',
             'email' => 'driver3@speedgo.com',
-            'phone' => '81338643',
+            'phone' => '70000004',
             'password' => Hash::make('password'),
             'role' => 'driver',
             'latitude' => 0.0,

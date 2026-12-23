@@ -77,7 +77,7 @@ class _RideBookingPanelState extends State<RideBookingPanel> {
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
             child: GooglePlacesAutoCompleteTextFormField(
               textEditingController: widget.controllers[index],
-              googleAPIKey: "AIzaSyDUAPMhKz0uqqwkVoWTdwpb0U9QSlpYHqE",
+              googleAPIKey: const String.fromEnvironment('GOOGLE_MAPS_API_KEY'),
               debounceTime: 400,
               countries: const [],
               fetchCoordinates: true,
