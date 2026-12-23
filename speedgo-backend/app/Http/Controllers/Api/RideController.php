@@ -132,7 +132,7 @@ class RideController extends Controller
         return $stop['latitude'] . ',' . $stop['longitude'];
     })->implode('|');
 
-    $apiKey = 'AIzaSyDUAPMhKz0uqqwkVoWTdwpb0U9QSlpYHqE'; // hardcoded test
+    $apiKey = config('services.google_maps.key');
 
 
 $params = [

@@ -24,11 +24,11 @@ php artisan migrate:fresh --seed
 ## 📱 Login Credentials After Seeder
 
 ### **Customer App:**
-- **Phone:** `81338640` (your real Lebanese number)
+- **Phone:** `70000001` (fake test number)
 - **Password:** `password`
 
 ### **Driver App:**
-- **Phone:** `81338641` (similar number for testing)
+- **Phone:** `70000002` (fake test number)
 - **Password:** `password`
 
 ### **Additional Test Drivers:**
@@ -37,18 +37,18 @@ php artisan migrate:fresh --seed
 
 ## 🧪 Test the Flow
 
-1. **Login as Customer** with `81338640` + `password`
+1. **Login as Customer** with `70000001` + `password`
 2. **Book a ride** - select pickup and dropoff
-3. **Login as Driver** with `81338641` + `password`
+3. **Login as Driver** with `70000002` + `password`
 4. **Check Ride Requests** - see your booked ride
 5. **Accept the ride** - moves to "My Rides"
 
 ## ✅ What the Seeder Does
 
 - ✅ **Clears existing users** with same emails/phones
-- ✅ **Creates customer** with your real number `81338640`
-- ✅ **Creates driver** with similar number `81338641`
+- ✅ **Creates customer** with test number `70000001`
+- ✅ **Creates driver** with test number `70000002`
 - ✅ **Creates test drivers** for additional testing
 - ✅ **Sets up GPS coordinates** for location tracking
 
-Run the seeder and you'll have working Lebanese phone numbers! 
+Run the seeder and you'll have working test accounts! 

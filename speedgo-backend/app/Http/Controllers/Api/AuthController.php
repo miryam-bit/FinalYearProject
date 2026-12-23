@@ -21,7 +21,7 @@ class AuthController extends Controller
                 'phone'    => 'required|unique:users,phone|regex:/^[0-9]{8}$/',
                 'password' => 'required|min:6'
             ], [
-                'phone.regex' => 'Phone number must be 8 digits (e.g., 81338640)',
+                'phone.regex' => 'Phone number must be 8 digits (e.g., 70000000)',
                 'phone.unique' => 'This phone number is already registered',
             ]);
 

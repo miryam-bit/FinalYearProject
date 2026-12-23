@@ -29,7 +29,7 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   final Completer<GoogleMapController> _controller = Completer();
   PolylinePoints polylinePoints = PolylinePoints(
-    apiKey: "AIzaSyDUAPMhKz0uqqwkVoWTdwpb0U9QSlpYHqE",
+    apiKey: const String.fromEnvironment('GOOGLE_MAPS_API_KEY'),
   );
 
   final List<Stop> _stops = [];
@@ -157,7 +157,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<Map<String, dynamic>?> getPlaceDetails(String placeId) async {
-    final apiKey = "AIzaSyDUAPMhKz0uqqwkVoWTdwpb0U9QSlpYHqE";
+    final apiKey = const String.fromEnvironment('GOOGLE_MAPS_API_KEY');
     final url =
         "https://maps.googleapis.com/maps/api/place/details/json?place_id=$placeId&key=$apiKey";
     final response = await http.get(Uri.parse(url));
